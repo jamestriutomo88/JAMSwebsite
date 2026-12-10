@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JAMS: James Animal Mission & Shelter</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <ul class="navbar" id="myNavbar">
+
+        <li class="logo">
+            <a href="index.html">
+                <img src="images/logo-cream.png" alt="JAMS home">
+            </a>
+        </li>
+
+        <li>
+            <a href="index.html" class="active">HOME</a>
+        </li>
+
+        <li>
+            <a href="what-we-do.html">WHAT WE DO</a>
+        </li>
+
+        <li>
+            <a href="get-involved.html">GET INVOLVED</a>
+        </li>
+
+        <li>
+            <a href="life-stories.html">LIFE STORIES</a>
+        </li>
+
+        <li>
+            <a href="learn.html">LEARN</a>
+        </li>
+
+        <li class="contact">
+            <a href="#" data-notice>CONTACT US</a>
+        </li>
+
+        <li class="hamburger">
+            <a href="#" id="menuIcon" aria-label="Menu">☰</a>
+        </li>
+
+    </ul>
+
+
+    <main>
+        <section class="hero home-hero">
+            <video class="hero-video" src="images/home_video.mp4" autoplay muted loop playsinline preload="auto" aria-label="JAMS: James Animal Mission &amp; Shelter"></video>
+        </section>
+
+        <section class="container">
+            <p class="mission">
+                Creating mutual understanding between humans and companion animals so they can coexist in harmony.
+            </p>
+        </section>
+
+        <section class="container" id="whats-on">
+            <h2 class="section-title">WHAT'S ON JAMS</h2>
+
+            <div class="roll compact" data-roll data-start="1">
+                <div class="roll-stage">
+                    <div class="roll-card event">
+                        <div class="roll-inner" style="--img: url('images/wwd_tebetdog.jpg');">
+                            <span class="badge">UPCOMING EVENT</span>
+                            <h3>Tebet Dogs Health Check</h3>
+                            <p class="meta">31 November 2026<br>Tebet Timur, Jakarta Selatan</p>
+                            <button class="card-button" type="button">VIEW DETAILS</button>
+                            <div class="roll-info">
+                                <span class="badge">UPCOMING EVENT</span>
+                                <h3>Tebet Dogs Health Check</h3>
+                                <p class="meta">31 November 2026<br>Tebet Timur, Jakarta Selatan</p>
+                                <p class="desc">A health check day for neighborhood dogs in Tebet Timur. Volunteer veterinarians will examine, vaccinate, and give care advice to the dogs and the people who look after them.</p>
+                                <div class="info-actions">
+                                    <button class="pill-white" type="button" data-notice>ASK ABOUT THIS</button>
+                                    <button class="info-close" type="button">SHOW LESS</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="roll-card event" data-hash="programs">
+                        <div class="roll-inner" style="--img: url('images/wwd_pantimcat.jpg');">
+                            <span class="badge">WEEKLY PROGRAM</span>
+                            <h3>PanTim Cats Weekly</h3>
+                            <p class="meta">Every Wednesday<br>Kelurahan Pancoran Timur, Jakarta Selatan</p>
+                            <button class="card-button" type="button">VIEW DETAILS</button>
+                            <div class="roll-info">
+                                <span class="badge">WEEKLY PROGRAM</span>
+                                <h3>PanTim Cats Weekly</h3>
+                                <p class="meta">Every Wednesday<br>Kelurahan Pancoran Timur, Jakarta Selatan</p>
+                                <p class="desc">A weekly routine where volunteers feed, monitor, and check on the stray cats around Kelurahan Pancoran Timur. Join in to learn how to care for community cats responsibly.</p>
+                                <div class="info-actions">
+                                    <button class="pill-white" type="button" data-notice>ASK ABOUT THIS</button>
+                                    <button class="info-close" type="button">SHOW LESS</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="roll-card event" data-hash="events">
+                        <div class="roll-inner" style="--img: url('images/wwd_panbarcat.jpg');">
+                            <span class="badge">ONGOING EVENT</span>
+                            <h3>PanBar Cats Sterilization</h3>
+                            <p class="meta">31 October 2026<br>Kelurahan Pancoran Barat, Jakarta Selatan</p>
+                            <button class="card-button" type="button">VIEW DETAILS</button>
+                            <div class="roll-info">
+                                <span class="badge">ONGOING EVENT</span>
+                                <h3>PanBar Cats Sterilization</h3>
+                                <p class="meta">31 October 2026<br>Kelurahan Pancoran Barat, Jakarta Selatan</p>
+                                <p class="desc">A community initiative providing sterilization services for stray cats in the Pancoran Barat area. Through responsible population management, the program aims to support healthier feline communities and improve their quality of life.</p>
+                                <div class="info-actions">
+                                    <button class="pill-white" type="button" data-notice>ASK ABOUT THIS</button>
+                                    <button class="info-close" type="button">SHOW LESS</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="roll-ctrl">
+                    <button class="c-btn c-prev" type="button" aria-label="Previous card"><svg class="chev" viewBox="0 0 12 8" width="12" height="8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                    <div class="roll-dots"></div>
+                    <button class="c-btn c-next" type="button" aria-label="Next card"><svg class="chev" viewBox="0 0 12 8" width="12" height="8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                </div>
+                <div class="roll-hint"><span class="mouse-icon"></span> SCROLL TO ROLL</div>
+            </div>
+
+        </section>
+
+        <section class="movement" id="movement">
+            <h2 class="big-title">BE PART OF THE MOVEMENT</h2>
+            <a class="movement-cta" href="get-involved.html">GET INVOLVED</a>
+        </section>
+
+        <section class="container" id="stories">
+            <h2 class="section-title">EVERY ANIMAL HAS THEIR OWN LIFE STORIES</h2>
+
+            <div class="card story" style="--img: url('images/home_tungtung.jpg');">
+                <span class="badge">LIFE STORY</span>
+                <h3>Tung-Tung, a Stray Cat Searching for Grass for Her to Sleep on</h3>
+                <p class="meta">By Nabil Athira D.<br>Published On: 14 October 2026 | Jakarta, Indonesia</p>
+                <a class="card-link" href="story-tungtung.html" tabindex="-1" aria-hidden="true"></a>
+                <a class="card-button" href="story-tungtung.html">READ FULL STORY</a>
+            </div>
+
+            <div class="story-buttons">
+                <a class="button brown" href="life-stories.html">SEE OTHER STRAY ANIMAL STORIES</a>
+                <a class="button outline" href="#" data-notice>I'D LIKE TO SHARE A STORY!</a>
+            </div>
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <div class="footer-main">
+
+            <a class="footer-logo" href="index.html">
+                <img src="images/jams_logo.svg" alt="JAMS">
+            </a>
+
+            <nav class="footer-cols" aria-label="Footer">
+                <div class="footer-col">
+                    <h4><a href="index.html">HOME</a></h4>
+                    <ul>
+                        <li><a href="index.html#whats-on">What's on JAMS</a></li>
+                        <li><a href="index.html#movement">Be part of the movement</a></li>
+                        <li><a href="index.html#stories">Featured life story</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4><a href="what-we-do.html">WHAT WE DO</a></h4>
+                    <ul>
+                        <li><a href="what-we-do.html#events">Events</a></li>
+                        <li><a href="what-we-do.html#programs">Programs</a></li>
+                        <li><a href="what-we-do.html#about">About us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4><a href="get-involved.html">GET INVOLVED</a></h4>
+                    <ul>
+                        <li><a href="get-involved.html#donate">Donate</a></li>
+                        <li><a href="get-involved.html#volunteer">Volunteer</a></li>
+                        <li><a href="get-involved.html#collab">Work/Collab</a></li>
+                        <li><a href="get-involved.html#adopt">Adopt</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4><a href="life-stories.html">LIFE STORIES</a></h4>
+                    <ul>
+                        <li><a href="story-tungtung.html">Tung-Tung</a></li><li><a href="story-oreo.html">Oreo</a></li><li><a href="story-milo.html">Milo's Little Corner</a></li>
+                        <li><a href="#" data-notice>Share a story</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4><a href="learn.html">LEARN</a></h4>
+                    <ul>
+                        <li><a href="learn-street-vendor.html">Cats at street food stalls</a></li><li><a href="learn-easier.html">Helping stray animals</a></li><li><a href="learn-injured.html">Finding an injured animal</a></li>
+                    </ul>
+                </div>
+            </nav>
+
+            <a class="button" href="#" data-notice>CONTACT US</a>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
